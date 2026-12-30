@@ -59,6 +59,6 @@ Nenhum filtro melhorou a relação sinal-ruído calculada: passou de 11,0 dB par
 
 ## Contexto
 
-Trabalhos 1 e 2 de Processamento Digital de Sinais, da Licenciatura em Engenharia Eletrotécnica e das Telecomunicações da Escola Superior de Tecnologia de Castelo Branco, 2025/2026. Os enunciados são dos docentes Pedro Torres e Geoffrey Spencer (TP1) e Pedro Torres (TP2).
+Trabalhos 1 e 2 de Processamento Digital de Sinais, da Licenciatura em Engenharia Eletrotécnica e das Telecomunicações da Escola Superior de Tecnologia de Castelo Branco, 2025/2026. Os enunciados são dos docentes Pedro Torres e Geoffrey Spencer (TP1) e Pedro Torres (TP2), e estão aqui com a sua autorização.
 
 Autores: Daizi Edwinka Asse e Echarme Kaya.
